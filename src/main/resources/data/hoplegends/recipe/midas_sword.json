@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:enchanted_golden_apple",
+    "minecraft:quartz",
+    "minecraft:quartz",
+    "minecraft:golden_apple",
+    "minecraft:diamond_sword"
+  ],
+  "result": {
+    "id": "hoplegends:midas_sword",
+    "count": 1
+  }
+}

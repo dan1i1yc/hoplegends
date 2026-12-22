@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:ghast_tear",
+    "minecraft:fermented_spider_eye",
+    "minecraft:redstone_block",
+    "minecraft:netherite_sword"
+  ],
+  "result": {
+    "id": "hoplegends:vampire_sabre",
+    "count": 1
+  }
+}

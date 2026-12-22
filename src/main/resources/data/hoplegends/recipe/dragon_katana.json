@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:ender_pearl",
+    "minecraft:ender_pearl",
+    "minecraft:dragon_breath",
+    "minecraft:diamond_sword"
+  ],
+  "result": {
+    "id": "hoplegends:dragon_katana",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:ender_eye",
+    "minecraft:echo_shard",
+    "minecraft:phantom_membrane",
+    "minecraft:diamond_sword"
+  ],
+  "result": {
+    "id": "hoplegends:shadow_blade",
+    "count": 1
+  }
+}
